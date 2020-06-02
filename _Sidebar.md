@@ -1,9 +1,9 @@
 Modul Pelatihan
 ------
 1. HTML, CSS, Javascript
-    [HTML](https://google.com)
-    CSS
-    Javascript
+    - [HTML](https://google.com)
+    - CSS
+    - Javascript
 2. Database & SQL
 3. PHP & ??
 4. Laravel & GIT
