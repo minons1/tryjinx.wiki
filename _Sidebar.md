@@ -1,2 +1,2 @@
-### Modul Pelatihan
+Modul Pelatihan
 ======
